@@ -6,16 +6,16 @@
 * St-Link V2
 
 ### Hardware Connections
-Stm8 PortA Pin1 (PA1) to TM1637 Clk
-Stm8 PortA Pin2 (PA2) to TM1637 DIO
-Stm8 PortB Pin5 (PB5) to Test Led
+> Stm8 PortA Pin1 (PA1) to TM1637 Clk
+> Stm8 PortA Pin2 (PA2) to TM1637 DIO
+> Stm8 PortB Pin5 (PB5) to Test Led
 
 ### Development Software environment used: 
-Ubuntu Linux
-vi(m) text editor
-Gnu Make
-SDCC compiler
-stm flash 
+> Ubuntu Linux
+> vi(m) text editor
+> Gnu Make
+> SDCC compiler
+> stm flash 
 
 ### Downloads
 SDCC Compiler [here](https://sourceforge.net/projects/sdcc/files/sdcc-linux-x86/3.6.0/)
