@@ -1,4 +1,26 @@
-Welcome to the Stm8Development wiki!
+# Welcome to the Stm8Development wiki!
+
+### Hardware used: 
+* Stm8s103f3 development board 
+* TM1637 display module
+* St-Link V2
+
+#### Hardware Connections
+Stm8 PortA Pin1 (PA1) to TM1637 Clk
+Stm8 PortA Pin2 (PA2) to TM1637 DIO
+Stm8 PortB Pin5 (PB5) to Test Led
+
+### Development Software environment used: 
+Ubuntu Linux
+vi(m) text editor
+Gnu Make
+SDCC compiler
+stm flash 
+
+### Downloads
+SDCC Compiler [here](https://sourceforge.net/projects/sdcc/files/sdcc-linux-x86/3.6.0/)
+Stm8flash [here](https://github.com/vdudouyt/stm8flash)
+
 
 The project is developed using Ubuntu Linux Command line and SDCC compiler.
 Clone the git project, goto Directory - DisplayAlphaNum.
