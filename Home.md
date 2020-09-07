@@ -22,6 +22,7 @@
 * Stm8flash [here](https://github.com/vdudouyt/stm8flash)
 
 
+
 The project is developed using Ubuntu Linux Command line and SDCC compiler.
 Clone the git project, goto Directory - DisplayAlphaNum.
 
@@ -33,6 +34,8 @@ The code is an example to demonstrate development of STM8 on linux, with sole mo
 The project uses (all/part-of) STM8 Library source code and header files, as is provided and licensed by the STMicroElectronics, 
 which can be downloaded from [STM8S/A Standard Peripheral Library](https://www.st.com/en/embedded-software/stsw-stm8069.html)
 If that code violates any copyright, corrective measures will be taken once brought to notice.
+
+
 
    
 
