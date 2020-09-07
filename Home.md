@@ -5,7 +5,7 @@
 * TM1637 display module
 * St-Link V2
 
-#### Hardware Connections
+### Hardware Connections
 Stm8 PortA Pin1 (PA1) to TM1637 Clk
 Stm8 PortA Pin2 (PA2) to TM1637 DIO
 Stm8 PortB Pin5 (PB5) to Test Led
