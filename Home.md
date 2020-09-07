@@ -18,8 +18,8 @@
 * stm flash 
 
 ### Downloads
-SDCC Compiler [here](https://sourceforge.net/projects/sdcc/files/sdcc-linux-x86/3.6.0/)
-Stm8flash [here](https://github.com/vdudouyt/stm8flash)
+* SDCC Compiler [here](https://sourceforge.net/projects/sdcc/files/sdcc-linux-x86/3.6.0/)
+* Stm8flash [here](https://github.com/vdudouyt/stm8flash)
 
 
 The project is developed using Ubuntu Linux Command line and SDCC compiler.
