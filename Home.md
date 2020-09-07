@@ -35,6 +35,8 @@ The project uses (all/part-of) STM8 Library source code and header files, as is 
 which can be downloaded from [STM8S/A Standard Peripheral Library](https://www.st.com/en/embedded-software/stsw-stm8069.html)
 If that code violates any copyright, corrective measures will be taken once brought to notice.
 
+View video displaying numbers and alphabets in sequence on Position 0 Seven segment display [here](https://www.instagram.com/p/CE1jl9kD_iH/?igshid=vwolb06dt7i4)
+
 
 
    
